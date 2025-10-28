@@ -12,5 +12,4 @@ This project demonstrates asynchronous background task management in Django usin
 pip install -r requirements.txt
 sudo service rabbitmq-server start
 celery -A alx_travel_app worker -l info
-python manage.py runserver
-rrrrrr
+python manage.py runserve
